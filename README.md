@@ -14,7 +14,7 @@ We use plain markdown to write the articles found at [graphsociety.org](https://
 ---
 ## Writing a note
  
-Open this folder as a vault in [Obsidian](https://obsidian.md) or use any text editor that your comfortable with. Each article here is a `.md` file and the directory structure becomes the site's URL structure that will get displayed in the Quartz 5 Explorer component.
+Open this folder as a vault in [Obsidian](https://obsidian.md) or use any text editor that your comfortable with. Each article here is a `.md` file and the directory structure becomes the Quartz 5 sidebar `Explorer`.
  
 ### Frontmatter
  
@@ -52,12 +52,12 @@ draft: false      # true keeps the note out of the built site
 | `![[diagram.svg]]` | An image or other file embedded inline |
 | `#tag` | A tag, same as listing it in frontmatter |
  
-Link by hand and link generously. Links are the structure: every `[[link]]` becomes an edge in the graph view and a backlink on the page it points to. A link to a note that does not exist yet is fine. It marks something still to write.
+Every `[[link]]` becomes an edge in the graph view and a backlink on the page it points to. A link to a note that does not exist yet is fine.
  
 ### Files and images
  
-Put images, PDFs and diagrams next to the notes that use them, or in a shared `assets/` folder. Anything that is not markdown is copied to the site as it is. Prefer SVG for diagrams.
- 
+Put images, PDFs and diagrams next to the notes that use them, or in a shared `assets/` folder. Anything that is not markdown is copied to the site as it is.
+
 ---
  
 ## Previewing locally
