@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 256" width="960" height="256" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">graphsociety/content: the Graph Society archive</title>
+  <desc id="desc">Graph Society banner for the content repository. The gs-mark and wordmark; the archive, every note on graphsociety.org kept as plain markdown and linked by hand; an engraved isometric card cabinet with its drawer open, one note lifted from its slot while a line is written, and dotted threads carrying a signal from its link to the tabs of other cards; and a drawing title block.</desc>
+  <!-- Graph Society, Strange Systems Department. Self-contained: no external fonts or images. -->
+  <style>
+    .m{font-family:'Cormorant Garamond','EB Garamond',Georgia,'Times New Roman',serif;font-style:italic;fill:#1b1b19}
+    .mg{font-family:'Cormorant Garamond','EB Garamond',Georgia,'Times New Roman',serif;font-style:italic;fill:#8b8a84}
+    .c{font-family:'DM Sans','Helvetica Neue',Helvetica,Arial,sans-serif;fill:#8b8a84;letter-spacing:.2em;font-size:8.5px}
+    .ci{font-family:'DM Sans','Helvetica Neue',Helvetica,Arial,sans-serif;fill:#1b1b19;letter-spacing:.2em;font-size:8.5px}
+    .ns *{vector-effect:non-scaling-stroke}
+    .draw{stroke-dasharray:1 1;stroke-dashoffset:1;animation:draw 1.2s cubic-bezier(.65,0,.25,1) var(--delay,0s) both}
+    .fade{animation:fade var(--dur,1s) ease-out var(--delay,0s) both}
+    .spike{stroke-dasharray:.16 1.3;stroke-dashoffset:.16;opacity:0;animation:spike 9.0s linear infinite}
+    .fire{opacity:0;animation:fire 9.0s linear infinite}
+    .tick{animation:tick 3s steps(1,end) 2.0s infinite}
+    .write{stroke-dasharray:1 1;stroke-dashoffset:1;animation:write 9.0s steps(14,end) 2.0s infinite}
+    @keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+    @keyframes fade{from{opacity:0}to{opacity:1}}
+    @keyframes spike{0%{stroke-dashoffset:.16;opacity:1}6.11%{stroke-dashoffset:-1;opacity:1}6.21%{opacity:0}100%{stroke-dashoffset:-1;opacity:0}}
+    @keyframes fire{0%{opacity:0}1.5%{opacity:.95}14%{opacity:0}100%{opacity:0}}
+    @keyframes tick{0%{opacity:1}50%{opacity:.25}}
+    @keyframes write{0%{stroke-dashoffset:1;opacity:1}22%{stroke-dashoffset:0;opacity:1}85%{stroke-dashoffset:0;opacity:1}95%{stroke-dashoffset:0;opacity:0}100%{stroke-dashoffset:1;opacity:0}}
+    @media (prefers-reduced-motion:reduce){
+      .draw,.fade,.spike,.fire,.tick,.write{animation:none}
+      .draw,.write{stroke-dashoffset:0}
+      .fade{opacity:1}
+      .spike,.fire{opacity:0}
+    }
+  </style>
+  <defs>
+    <clipPath id="gs-clip" clipPathUnits="userSpaceOnUse"><rect x="-10" y="-1.2" width="700" height="61.2"/></clipPath>
+    <g id="gs-word" fill="none" stroke="#1b1b19" stroke-width="5" stroke-linejoin="miter" stroke-miterlimit="10" clip-path="url(#gs-clip)">
+      <path d="M51.07 12.32A27.5 27.5 0 1 0 57.5 30H32"/>
+      <path transform="translate(76 0)" d="M2.5 60V2.5H26A14.75 14.75 0 0 1 26 32H2.5M22 32L42 60"/>
+      <path transform="translate(128 0)" d="M2 62L24 6L46 62M10.6 40H37.4"/>
+      <path transform="translate(186 0)" d="M2.5 60V2.5H24A15.25 15.25 0 0 1 24 33H2.5"/>
+      <path transform="translate(238 0)" d="M2.5 0V60M42.5 0V60M2.5 30H42.5"/>
+      <path transform="translate(322 0)" d="M26.75 10.72A12.5 12.5 0 1 0 8.09 25.42L21.91 34.58A12.5 12.5 0 1 1 3.25 49.28"/>
+      <circle transform="translate(365 0)" cx="30" cy="30" r="27.5"/>
+      <path transform="translate(437 0)" d="M51.07 12.32A27.5 27.5 0 1 0 51.07 47.68"/>
+      <path transform="translate(505 0)" d="M2.5 0V60"/>
+      <path transform="translate(524 0)" d="M40 2.5H2.5V57.5H40M2.5 30H36"/>
+      <path transform="translate(576 0)" d="M0 2.5H44M22 2.5V60"/>
+      <path transform="translate(624 0)" d="M-1 -6L22 31L45 -6M22 31V60"/>
+    </g>
+  </defs>
+  <rect width="960" height="256" fill="#f1f0ec"/>
+  <path d="M.5 .5H959.5V255.5H.5Z" stroke="#d6d4cd"/>
+  <path d="M8 18V8H18M942 8H952V18M8 238V248H18M942 248H952V238" stroke="#1b1b19" stroke-width=".8"/>
+  <path d="M32 40.5H928M32 215.5H928" stroke="#bcbbb4" stroke-width=".6"/>
+  <text class="ci" x="32" y="27">GS-002</text>
+  <text class="c" x="90" y="27">NANOTECH · UNCONVENTIONAL COMPUTING · COMPLEX SYSTEMS · SELF-ASSEMBLY · SELF-ORGANIZATION · EMERGENCE</text>
+  <text class="c" x="928" y="27" text-anchor="end">SHEET 01 / 01</text>
+  <text x="32" y="237"><tspan class="m" font-size="12.5">Strange systems for strange times.</tspan><tspan class="mg" font-size="11.5" dx="7">~ jerlendds</tspan></text>
+  <text x="928" y="237" text-anchor="end"><tspan class="ci" font-size="8">STRANGE SYSTEMS DEPARTMENT</tspan><tspan class="mg" font-size="11" dx="7">•</tspan><tspan class="m" font-size="12.5" dx="7">Do </tspan><tspan class="m" font-size="12.5" font-style="normal" letter-spacing=".06em">NOT</tspan><tspan class="m" font-size="12.5"> let the network escape.</tspan></text>
+  <g class="fade" style="--delay:.1s;--dur:1.2s">
+    <path d="M36 56H416.5" stroke="#8b8a84" stroke-width="1" stroke-dasharray=".01 4.5" stroke-linecap="round"/>
+    <path d="M36 86H416.5" stroke="#8b8a84" stroke-width="1" stroke-dasharray=".01 4.5" stroke-linecap="round"/>
+  </g>
+  <path class="draw" pathLength="1" d="M36 71H416.5" stroke="#a7a69f" stroke-width=".8"/>
+  <path class="draw" pathLength="1" style="--delay:.1s" d="M52.12 46V92" stroke="#a7a69f" stroke-width=".8"/>
+  <circle class="fade" style="--delay:.3s" cx="52.12" cy="71" r="11" stroke="#8b8a84" stroke-width=".6" stroke-dasharray="2 1.8"/>
+  <g class="fade" style="--delay:.4s;--dur:1.4s" transform="translate(40 56) scale(0.5)">
+    <g transform="translate(-5.75 -12)"><g stroke="#1b1b19" stroke-width="4"><path d="M26.03 20.36A22 22 0 0 0 24.53 63.31"/><path d="M33.97 63.64A22 22 0 0 0 52 42H30"/><path d="M44 9C40 2.5 32 4 31 14L29 70C28 80 20 81.5 16 75"/></g><g fill="#1b1b19"><circle cx="44" cy="9" r="4.4"/><circle cx="16" cy="75" r="4.4"/><circle cx="30" cy="42" r="5.2"/></g></g>
+    <use href="#gs-word" xlink:href="#gs-word" transform="translate(72 0)"/>
+  </g>
+  <g class="fade" style="--delay:.7s;--dur:1.4s">
+    <text class="c" x="40" y="103" font-size="7.5">AN INDEPENDENT RESEARCH INITIATIVE</text>
+    <text class="m" x="40" y="131" font-size="16.5">The archive: every note on graphsociety.org,</text>
+    <text class="m" x="40" y="151" font-size="16.5">kept as plain markdown, linked by hand.</text>
+    <text class="mg" x="40" y="171" font-size="12">Write in any editor; Quartz 5 renders the rest.</text>
+    <text x="40" y="199"><tspan class="m" font-size="11" font-style="normal">[[ ]]</tspan><tspan class="c" font-size="7.5" dx="6">LINKS</tspan></text>
+    <text x="134" y="199"><tspan class="m" font-size="11" font-style="normal">#</tspan><tspan class="c" font-size="7.5" dx="6">TAGS</tspan></text>
+    <text x="198.4" y="199"><tspan class="m" font-size="11" font-style="normal">---</tspan><tspan class="c" font-size="7.5" dx="6">FRONTMATTER</tspan></text>
+    <text x="324.4" y="199"><tspan class="m" font-size="11" font-style="normal">←</tspan><tspan class="c" font-size="7.5" dx="6">BACKLINKS</tspan></text>
+  </g>
+  <path d="M458.5 52V204M780.5 52V204" stroke="#d6d4cd" stroke-width=".6"/>
+  <g class="fade" style="--delay:.9s;--dur:1.6s">
+    <text class="c" x="476" y="190" font-size="7.5">FIG. 2</text>
+    <text class="mg" x="476" y="204" font-size="10.5">the archive, drawer open</text>
+    <polygon points="558.02,112 516.45,136 602.19,185.5 643.76,161.5" fill="#f1f0ec" stroke="#1b1b19" stroke-width="0.5" stroke-linejoin="round"/>
+    <polygon points="558.02,112 643.76,161.5 643.76,143.5 558.02,94" fill="#f1f0ec" stroke="#1b1b19" stroke-width="0.5" stroke-linejoin="round"/>
+    <polygon points="558.02,112 516.45,136 516.45,118 558.02,94" fill="#f1f0ec" stroke="#1b1b19" stroke-width="0.5" stroke-linejoin="round"/>
+    <path d="M537.23 121L622.97 170.5" stroke="#8b8a84" stroke-width=".5"/>
+    <polygon points="560.62,115 524.24,136 524.24,104.5 560.62,83.5" fill="#f1f0ec" stroke="#1b1b19" stroke-width="0.5" stroke-linejoin="round"/>
+    <polygon points="560.62,83.5 550.23,89.5 551.26,84.4 559.58,79.6" fill="#f1f0ec" stroke="#1b1b19" stroke-width="0.5" stroke-linejoin="round"/>
+    <polygon points="567.11,118.75 530.74,139.75 530.74,108.25 567.11,87.25" fill="#f1f0ec" stroke="#1b1b19" stroke-width="0.5" stroke-linejoin="round"/>
+    <polygon points="554.12,94.75 543.73,100.75 544.77,95.65 553.08,90.85" fill="#f1f0ec" stroke="#1b1b19" stroke-width="0.5" stroke-linejoin="round"/>
+    <polygon points="573.61,122.5 537.23,143.5 537.23,112 573.61,91" fill="#f1f0ec" stroke="#1b1b19" stroke-width="0.5" stroke-linejoin="round"/>
+    <polygon points="547.63,106 537.23,112 538.27,106.9 546.59,102.1" fill="#f1f0ec" stroke="#1b1b19" stroke-width="0.5" stroke-linejoin="round"/>
+    <polygon points="580.1,126.25 543.73,147.25 543.73,115.75 580.1,94.75" fill="#f1f0ec" stroke="#1b1b19" stroke-width="0.5" stroke-linejoin="round"/>
+    <polygon points="580.1,94.75 569.71,100.75 570.75,95.65 579.06,90.85" fill="#f1f0ec" stroke="#1b1b19" stroke-width="0.5" stroke-linejoin="round"/>
+    <polygon points="586.6,130 550.23,151 550.23,119.5 586.6,98.5" fill="#f1f0ec" stroke="#1b1b19" stroke-width="0.5" stroke-linejoin="round"/>
+    <polygon points="573.61,106 563.22,112 564.25,106.9 572.57,102.1" fill="#f1f0ec" stroke="#1b1b19" stroke-width="0.5" stroke-linejoin="round"/>
+    <polygon points="593.09,133.75 556.72,154.75 556.72,123.25 593.09,102.25" fill="#f1f0ec" stroke="#1b1b19" stroke-width="0.5" stroke-linejoin="round"/>
+    <polygon points="567.11,117.25 556.72,123.25 557.76,118.15 566.07,113.35" fill="#f1f0ec" stroke="#1b1b19" stroke-width="0.5" stroke-linejoin="round"/>
+    <polygon points="599.59,137.5 563.22,158.5 563.22,127 599.59,106" fill="#f1f0ec" stroke="#1b1b19" stroke-width="0.5" stroke-linejoin="round"/>
+    <polygon points="599.59,106 589.2,112 590.24,106.9 598.55,102.1" fill="#f1f0ec" stroke="#1b1b19" stroke-width="0.5" stroke-linejoin="round"/>
+    <path d="M606.08 141.25L606.08 109.75L569.71 130.75L569.71 162.25" stroke="#8b8a84" stroke-width=".55" stroke-dasharray="1.4 1.4"/>
+    <polygon points="612.58,145 576.21,166 576.21,134.5 612.58,113.5" fill="#f1f0ec" stroke="#1b1b19" stroke-width="0.5" stroke-linejoin="round"/>
+    <polygon points="586.6,128.5 576.21,134.5 577.25,129.4 585.56,124.6" fill="#f1f0ec" stroke="#1b1b19" stroke-width="0.5" stroke-linejoin="round"/>
+    <polygon points="619.07,148.75 582.7,169.75 582.7,138.25 619.07,117.25" fill="#f1f0ec" stroke="#1b1b19" stroke-width="0.5" stroke-linejoin="round"/>
+    <polygon points="619.07,117.25 608.68,123.25 609.72,118.15 618.03,113.35" fill="#f1f0ec" stroke="#1b1b19" stroke-width="0.5" stroke-linejoin="round"/>
+    <polygon points="625.57,152.5 589.2,173.5 589.2,142 625.57,121" fill="#f1f0ec" stroke="#1b1b19" stroke-width="0.5" stroke-linejoin="round"/>
+    <polygon points="612.58,128.5 602.19,134.5 603.23,129.4 611.54,124.6" fill="#f1f0ec" stroke="#1b1b19" stroke-width="0.5" stroke-linejoin="round"/>
+    <polygon points="632.06,156.25 595.69,177.25 595.69,145.75 632.06,124.75" fill="#f1f0ec" stroke="#1b1b19" stroke-width="0.5" stroke-linejoin="round"/>
+    <polygon points="606.08,139.75 595.69,145.75 596.73,140.65 605.04,135.85" fill="#f1f0ec" stroke="#1b1b19" stroke-width="0.5" stroke-linejoin="round"/>
+    <polygon points="516.45,136 602.19,185.5 602.19,167.5 516.45,118" fill="#f1f0ec" stroke="#1b1b19" stroke-width="0.75" stroke-linejoin="round"/>
+    <path d="M520.35 137.2L520.35 121.3M524.24 139.45L524.24 123.55M528.14 141.7L528.14 125.8M532.04 143.95L532.04 128.05M535.94 146.2L535.94 130.3M539.83 148.45L539.83 132.55M543.73 150.7L543.73 134.8M547.63 152.95L547.63 137.05M551.52 155.2L551.52 139.3M555.42 157.45L555.42 141.55M559.32 159.7L559.32 143.8M563.22 161.95L563.22 146.05M567.11 164.2L567.11 148.3M571.01 166.45L571.01 150.55M574.91 168.7L574.91 152.8M578.8 170.95L578.8 155.05M582.7 173.2L582.7 157.3M586.6 175.45L586.6 159.55M590.5 177.7L590.5 161.8M594.39 179.95L594.39 164.05M598.29 182.2L598.29 166.3" stroke="#8b8a84" stroke-width=".35"/>
+    <polygon points="645.05,162.25 600.89,187.75 600.89,166.75 645.05,141.25" fill="#f1f0ec" stroke="#1b1b19" stroke-width="0.75" stroke-linejoin="round"/>
+    <polygon points="630.77,158.5 615.18,167.5 615.18,162.25 630.77,153.25" fill="#f1f0ec" stroke="#1b1b19" stroke-width="0.5" stroke-linejoin="round"/>
+    <path d="M628.82 156.93L617.13 163.68" stroke="#8b8a84" stroke-width=".4"/>
+    <path d="M627.52 166.38L618.42 171.62" stroke="#1b1b19" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M606.08 108.25L606.08 93.25M569.71 129.25L569.71 114.25" stroke="#8b8a84" stroke-width=".55" stroke-dasharray="2 2"/>
+    <path d="M587.9 111.25L587.9 108.25" stroke="#1b1b19" stroke-width=".6"/>
+    <path d="M585.9 113.5L587.9 108.25L589.9 113.5" stroke="#1b1b19" stroke-width=".6"/>
+    <polygon points="606.08,93.25 569.71,114.25 569.71,78.25 606.08,57.25" fill="#f1f0ec" stroke="#1b1b19" stroke-width="0.75" stroke-linejoin="round"/>
+    <polygon points="606.08,57.25 595.69,63.25 596.73,58.15 605.04,53.35" fill="#f1f0ec" stroke="#1b1b19" stroke-width="0.75" stroke-linejoin="round"/>
+    <path d="M602.84 63.62L572.96 80.88" stroke="#bcbbb4" stroke-width=".5" stroke-dasharray="1.2 1"/>
+    <path d="M602.84 68.88L586.6 78.25" stroke="#1b1b19" stroke-width="1.5"/>
+    <path d="M602.84 74.88L574.26 91.38M602.84 78.93L578.15 93.18" stroke="#8b8a84" stroke-width=".45"/>
+    <path d="M602.84 83.72L596.34 87.47" stroke="#8b8a84" stroke-width=".45"/>
+    <path d="M593.22 87.33L594.39 86.65L594.39 90.55L593.22 91.22M592.05 88L593.22 87.33L593.22 91.22L592.05 91.9M576.08 97.22L574.91 97.9L574.91 101.8L576.08 101.12M577.25 96.55L576.08 97.22L576.08 101.12L577.25 100.45" stroke="#1b1b19" stroke-width=".55"/>
+    <path d="M591.53 90.25L577.76 98.2" stroke="#1b1b19" stroke-width="1.3"/>
+    <path class="write" pathLength="1" d="M602.84 88.07L580.1 101.2" stroke="#1b1b19" stroke-width=".6"/>
+  </g>
+  <path d="M584.65 94.22Q566.79 77.25 548.93 93.25" stroke="#8b8a84" stroke-width=".75" stroke-dasharray=".01 2.4" stroke-linecap="round"/>
+  <path class="spike" pathLength="1" style="animation-delay:4.40s" d="M584.65 94.22Q566.79 77.25 548.93 93.25" stroke="#1b1b19" stroke-width="1.5" stroke-linecap="round"/>
+  <circle class="fire" style="animation-delay:4.90s" cx="548.93" cy="93.25" r="2.2" fill="#1b1b19"/>
+  <circle cx="548.93" cy="93.25" r=".9" fill="#1b1b19"/>
+  <path d="M584.65 94.22Q576.53 72.22 568.41 104.5" stroke="#8b8a84" stroke-width=".75" stroke-dasharray=".01 2.4" stroke-linecap="round"/>
+  <path class="spike" pathLength="1" style="animation-delay:5.00s" d="M584.65 94.22Q576.53 72.22 568.41 104.5" stroke="#1b1b19" stroke-width="1.5" stroke-linecap="round"/>
+  <circle class="fire" style="animation-delay:5.50s" cx="568.41" cy="104.5" r="2.2" fill="#1b1b19"/>
+  <circle cx="568.41" cy="104.5" r=".9" fill="#1b1b19"/>
+  <path d="M584.65 94.22Q596.02 66.22 607.38 127" stroke="#8b8a84" stroke-width=".75" stroke-dasharray=".01 2.4" stroke-linecap="round"/>
+  <path class="spike" pathLength="1" style="animation-delay:5.60s" d="M584.65 94.22Q596.02 66.22 607.38 127" stroke="#1b1b19" stroke-width="1.5" stroke-linecap="round"/>
+  <circle class="fire" style="animation-delay:6.10s" cx="607.38" cy="127" r="2.2" fill="#1b1b19"/>
+  <circle cx="607.38" cy="127" r=".9" fill="#1b1b19"/>
+  <circle cx="584.65" cy="94.22" r="1.3" fill="#1b1b19"/>
+  <g class="fade" style="--delay:1.2s;--dur:1.4s">
+    <path d="M606.08 70.75L656 66H674" stroke="#8b8a84" stroke-width=".8" stroke-dasharray=".01 2.6" stroke-linecap="round"/>
+    <circle cx="606.08" cy="70.75" r="1.1" fill="#1b1b19"/>
+    <text class="ci" x="680" y="69" font-size="7.5">NOTE</text>
+    <text class="mg" x="680" y="81" font-size="10.5"># title, [[link]]</text>
+    <path d="M625.57 125.5L656 120H674" stroke="#8b8a84" stroke-width=".8" stroke-dasharray=".01 2.6" stroke-linecap="round"/>
+    <circle cx="625.57" cy="125.5" r="1.1" fill="#1b1b19"/>
+    <text class="ci" x="680" y="123" font-size="7.5">CARDS</text>
+    <text class="mg" x="680" y="135" font-size="10.5">one file, one card</text>
+    <path d="M645.05 153.25L656 174H674" stroke="#8b8a84" stroke-width=".8" stroke-dasharray=".01 2.6" stroke-linecap="round"/>
+    <circle cx="645.05" cy="153.25" r="1.1" fill="#1b1b19"/>
+    <text class="ci" x="680" y="177" font-size="7.5">DRAWER</text>
+    <text class="mg" x="680" y="189" font-size="10.5">content/  ·  *.md</text>
+  </g>
+  <g class="fade" style="--delay:1.1s;--dur:1.4s">
+    <text class="c" x="796" y="62" font-size="7">PROJECT</text>
+    <text class="m" x="796" y="81" font-size="14">content/</text>
+    <path d="M796 90.5H928" stroke="#d6d4cd" stroke-width=".6"/>
+    <text class="c" x="796" y="105" font-size="7">FORMAT</text>
+    <text class="m" x="852" y="105.5" font-size="11.5">markdown</text>
+    <path d="M796 112.6H928" stroke="#d6d4cd" stroke-width=".6"/>
+    <text class="c" x="796" y="127.6" font-size="7">EDITOR</text>
+    <text class="m" x="852" y="128.1" font-size="11.5">Obsidian, any</text>
+    <path d="M796 135.2H928" stroke="#d6d4cd" stroke-width=".6"/>
+    <text class="c" x="796" y="150.2" font-size="7">RENDER</text>
+    <text class="m" x="852" y="150.7" font-size="11.5">Quartz 5</text>
+    <path d="M796 157.8H928" stroke="#d6d4cd" stroke-width=".6"/>
+    <text class="c" x="796" y="172.79999999999998" font-size="7">REV.</text>
+    <text class="m" x="852" y="173.29999999999998" font-size="11.5">2026.12</text>
+    <path d="M796 180.4H928" stroke="#d6d4cd" stroke-width=".6"/>
+    <text class="c" x="796" y="195.39999999999998" font-size="7">STATUS</text>
+    <circle class="tick" cx="854.5" cy="191.89999999999998" r="2.3" fill="#1b1b19"/>
+    <text class="m" x="861" y="195.89999999999998" font-size="11.5">writing</text>
+    <path d="M796 203H928" stroke="#d6d4cd" stroke-width=".6"/>
+    <path d="M844.5 90V203" stroke="#d6d4cd" stroke-width=".6"/>
+  </g>
+</svg>
