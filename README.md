@@ -38,7 +38,7 @@ draft: false      # true keeps the note out of the built site
 | `tags` | Groups notes. Each tag gets its own listing page. |
 | `aliases` | Other names the note can be linked by. |
 | `permalink` | A fixed URL that overrides the file path. |
-| `view` | Asks pagecraft for a specific layout, such as `home`. |
+| `view` | Asks graphcraft for a specific layout, such as `home`. |
 | `draft` | `true` keeps the note in the repo but off the site. |
  
 ### Linking
@@ -56,7 +56,7 @@ Every `[[link]]` becomes an edge in the graph view and a backlink on the page it
  
 ### Files and images
  
-Put images, PDFs and diagrams next to the notes that use them, or in a shared `assets/` folder. Anything that is not markdown is copied to the site as it is.
+Put images, PDFs and diagrams next to the notes that use them, preferably in a shared `.assets/` folder. Anything that is not markdown is copied to the site as it is.
 
 ---
  
@@ -66,8 +66,7 @@ You need the website repo, which pulls in this repo as a submodule:
  
 ```bash
 git clone --recurse-submodules git@github.com:graphsociety/graphsociety.org.git
-cd graphsociety.org
- 
+cd graphsociety.org/
 SHARP_IGNORE_GLOBAL_LIBVIPS=1 npm i
  
 # graphcraft and the dev server together:
@@ -77,7 +76,7 @@ npm start
 npx quartz build --serve
 ```
  
-The site runs at `http://localhost:8080` and rebuilds when a note changes.
+The site runs at [`http://localhost:6565`](http://localhost:6565/) and rebuilds when a note changes.
 
 ---
  
