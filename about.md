@@ -9,7 +9,7 @@ tags:
 
 Human culture, our minds and cognition, and [molecules](https://www.britannica.com/science/molecule) are often best studied as [*network graphs*](https://www.networksciencebook.com/). From molecular networks, to neural networks, to networks of association accumulating knowledge itself, to animals organizing into social networks, we're practically composed of networks and all of them can be manipulated and modified if you learn how to do so. 
 
-> Change the graph, change the world 
+> Change the graph, change the world.
 >
 > ~ _our motto_
 
