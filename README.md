@@ -93,7 +93,14 @@ The site runs at [`http://localhost:6565`](http://localhost:6565/) and rebuilds 
 - **Cite sources** with their respective URL, and add useful ones to the `/chat#Links` chat room.
 - **Working notes are welcome.** Half-finished is fine. Mark something `draft: true` only if it really should not be public yet.
 - **Trust, but verify.** Say which claims you have checked yourself and which come from elsewhere.
- 
+
+#### Obsidian
+
+These plugins are installed into the `.obsidian` directory:
+
+1. obsidian://show-plugin?id=datacore
+2. obsidian://show-plugin?id=discourse-graphs
+
 ---
  
 <p align="center"><sub>STRANGE SYSTEMS DEPARTMENT • <i>Do NOT let the network escape.</i></sub></p>
