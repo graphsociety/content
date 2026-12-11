@@ -1,5 +1,6 @@
 ---
 view: home
+comments: false
 title: "Novelty, nanotech, and nonsense: the three stages of speculative engineering."
 description: "The interesting territory is where they intersect: possible, unexplored, and conceptually absurd. Graph Society is an independent research initiative exploring how unconventional computing, nanotech, complex systems, self-assembly, self-organization, and emergent systems might address otherwise intractable engineering problems."
 date: 2026-09-04

@@ -1,6 +1,7 @@
 ---
-title: Skill tree
 view: skills-fullscreen
+comments: false
+title: Skill tree
 description: Everything Graph Society works on, from arithmetic up to computing in matter, drawn as one tree.
 hide:
  - title
