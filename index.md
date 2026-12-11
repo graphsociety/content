@@ -6,6 +6,10 @@ description: "The interesting territory is where they intersect: possible, unexp
 date: 2026-09-04
 ---
 
+> When you know a thing, to hold that you know it; and when you do not
+> know a thing, to allow that you do not know it — this is knowledge.
+> *— Confucius, Analects 2.17, tr. Legge*
+
 ```yml programme
 - id: R-01
   title: Physical reservoirs
