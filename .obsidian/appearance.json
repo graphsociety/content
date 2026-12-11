@@ -1,4 +1,6 @@
 {
   "showRibbon": false,
-  "accentColor": "#f5ffd1"
+  "accentColor": "#e87a30",
+  "theme": "system",
+  "baseFontSizeAction": false
 }
